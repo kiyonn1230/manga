@@ -11,10 +11,15 @@ Web ツールです。AI による自動判定は行わず、「人が気づく�
 
 ```bash
 npm install
-npm run dev      # 開発サーバ(http://localhost:5173)
-npm run build    # 型チェック + 本番ビルド
-npm run preview  # ビルド成果物のプレビュー
+npm run dev           # 開発サーバ(http://localhost:5173)
+npm run build         # 型チェック + 本番ビルド(dist/)
+npm run build:single  # CSS/JS を全インライン化した単一 HTML(dist-single/index.html)
+npm run preview       # ビルド成果物のプレビュー
 ```
+
+`build:single` はバックエンド不要・外部リクエストなしの性質を活かし、CSS/JS をすべて
+`index.html` に埋め込んだ1枚の HTML を生成する。ファイルを開くだけで動くため、配布・共有・
+静的ホスティングに使える。
 
 ## 実装状況(段階リリース)
 
